@@ -1,0 +1,9 @@
+<h2>Painel Admin</h2>
+
+{% for id, nome, comentario in dados %}
+    <div style="border:1px solid black; margin:10px; padding:10px;">
+        <b>{{ nome }}</b><br>
+        {{ comentario }}<br>
+        <a href="/delete/{{ id }}">Excluir</a>
+    </div>
+{% endfor %}

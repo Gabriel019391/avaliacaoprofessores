@@ -1,0 +1,118 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #0b1220;
+    color: #e6f0ff;
+}
+
+/* topo */
+.topbar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    padding: 15px;
+}
+
+/* bolinha admin */
+.admin-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: linear-gradient(90deg, #2f6fff, #4d8dff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 15px rgba(77, 141, 255, 0.4);
+    transition: 0.2s;
+}
+
+.admin-btn:hover {
+    transform: scale(1.1);
+}
+
+/* container */
+.container {
+    max-width: 650px;
+    margin: 90px auto;
+    background: #121b2f;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid #1f2a44;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #6ea8ff;
+}
+
+p {
+    text-align: center;
+    color: #c9d6ff;
+}
+
+/* botão grande principal */
+.big-btn {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    padding: 18px;
+    background: linear-gradient(90deg, #2f6fff, #4d8dff);
+    color: white;
+    border-radius: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+.big-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(77, 141, 255, 0.5);
+}
+
+/* inputs */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #2a3b5f;
+    background: #0e1628;
+    color: #e6f0ff;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: linear-gradient(90deg, #2f6fff, #4d8dff);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.02);
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: #6ea8ff;
+    text-decoration: none;
+}
+
+.card {
+    background: #0e1628;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #223355;
+}
